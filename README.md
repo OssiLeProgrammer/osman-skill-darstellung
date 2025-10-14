@@ -19,7 +19,7 @@ Da dieses Projekt mit **React** entwickelt wurde, stellen Sie bitte zunächst si
 Falls alle oben genannten Programme installiert sind, führen Sie bitte folgenden Befehl im Terminal aus:
 
 ```bash
-serve -s build
+
 ```
 
 > Hinweis: Der Terminalpfad muss sich im Verzeichnis des Projekts befinden (z. B. mittels `cd <Projektpfad>`).
