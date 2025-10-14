@@ -1,0 +1,86 @@
+.Home h5, p {
+    color: rgba(0, 0, 0, 1);
+    text-align: center;
+}
+
+.mainHeading {
+    text-align: center;
+    color: rgb(98, 0, 255);
+    margin: 50px 0 0px 0;
+}
+
+.dataList {
+    width: 600px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.carousel,
+.carousel-item,
+.carousel-item img {
+  max-height: 500px;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(0%);
+}
+
+.myNavbar {
+    display: flex;
+    justify-content: center;
+}
+.myNavbar > :hover{
+    color: aquamarine;
+}
+
+.LaufbahnClass, .card-text {
+    color:blue;
+}
+
+.myCard {
+    width: 30vw;              /* Set width of the card */
+    height: 30vw;             /* Set height of the card */
+    border: 20px solid black; /* Border around the card */
+    box-sizing: border-box;   /* Includes the border in the element's size */
+    overflow: hidden;         /* Hide anything overflowing the card */
+    margin: 0 auto;
+    margin-top: 200px;
+    margin-bottom: 400px;
+    background-color: lightgray;
+}
+.myCard, .p {
+    color:blue;
+}
+.myCard img {
+    width: 100%;               /* Image takes the full width of the card */
+    height: 70%;              /* Maintain the aspect ratio */
+    object-fit: cover;         /* Ensure the image fills the space without distortion */
+}
+
+.Qualis {
+    width: 30vw;
+    height: auto;
+    margin: 0 auto;
+}
+
+.Qualis, .list-group-item {
+    text-align: center;
+}
+
+.Qualis, .list-group-item {
+    color:rgb(98, 0, 255)
+}
+
+.Qualis, .list-group-item:hover {
+    color:rgb(180, 30, 19)
+}
+
+.linkButton {
+    border-color: rgb(75, 10, 10);
+    border-width: 10px;
+    border-style: solid;
+}

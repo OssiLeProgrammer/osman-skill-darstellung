@@ -1,70 +1,49 @@
-# Getting Started with Create React App
+# **Das Projekt**
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Dieses Projekt stellt mein bisheriges Leben in groben Zügen dar.
+Zudem zeigt es meine aktuellen Programmierkenntnisse und einige meiner bisherigen Arbeiten.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## **Anleitung**
 
-### `npm start`
+Da dieses Projekt mit **React** entwickelt wurde, stellen Sie bitte zunächst sicher, dass folgende Voraussetzungen erfüllt sind:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+1. **Node.js** ist installiert.
+2. **npm** (Node Package Manager) ist installiert.
+3. **serve** ist installiert (kann mit `npm install -g serve` installiert werden).
+   *„serve“ ist ein Programm, das aus den Build-Dateien einen lokalen Server erstellt.*
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### **Start des Projekts:**
 
-### `npm test`
+Falls alle oben genannten Programme installiert sind, führen Sie bitte folgenden Befehl im Terminal aus:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+serve -s build
+```
 
-### `npm run build`
+> Hinweis: Der Terminalpfad muss sich im Verzeichnis des Projekts befinden (z. B. mittels `cd <Projektpfad>`).
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## **Aufbau des Programms**
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Wie bereits erwähnt, wurde das Programm mit **React** erstellt.
+Die zentrale Datei, die die Anwendung startet, ist **index.js**.
 
-### `npm run eject`
+Die Website besteht aus **fünf verschiedenen Seiten**, darunter:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+* **Home** – Übersicht über meinen bisherigen Lebensweg
+* **Qualifikationen** – Darstellung meiner Kenntnisse
+* **Projekte** – Präsentation meiner bisherigen Arbeiten
+* **Navigation** – Eine Navigationsleiste, die den Wechsel zwischen den Seiten ermöglicht
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Der **public**-Ordner ist relativ umfangreich, da er mehrere Bilder und Mediendateien enthält.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Im Verzeichnis **demo/mk2** befindet sich außerdem eine **.wasm**-Datei.
+Diese gehört zu einem Projektskript, das einen **Modul-Loader** verwendet.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Ein Modul-Loader wird benötigt, um das dargestellte grafische Programm bei Bedarf entladen zu können – denn das wiederholte Laden desselben Moduls würde unnötige Ressourcen beanspruchen.
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Das grafische Programm selbst wurde in **C++ mit OpenGL** entwickelt.
+Durch die Nutzung von **WebAssembly (WASM)** kann die Anwendung deutlich schneller ausgeführt werden als eine reine JavaScript-Variante, weshalb sich diese Implementierung besonders lohnt.
