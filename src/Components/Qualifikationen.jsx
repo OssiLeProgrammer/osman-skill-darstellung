@@ -13,7 +13,7 @@ class Qualifikationen extends Component {
                 <li className="list-group-item" onClick={()=>{this.changeImg("10.jpeg")}}>1. 10 Finger Schreiben</li>
                 <li className="list-group-item" onClick={()=>{this.changeImg("Abi.jpeg")}}>2. Hoschulreife - Abitur</li>
                 <li className="list-group-item" onClick={()=>{this.changeImg("cpp.png")}}>3. Feste Programmierkentnisse (Python, JS, C/C++)</li>
-                <li className="list-group-item" onClick={()=>{this.changeImg("frank.jpeg")}}>4. Deutsch, Englisch, Französich</li>
+                <li className="list-group-item" onClick={()=>{this.changeImg("frank.jpeg")}}>4. Deutsch, Englisch, Türkisch</li>
             </ul>
             <img id="mimg" src="./Abi.jpeg" className="img-fluid" alt="..."></img>
         </div>);

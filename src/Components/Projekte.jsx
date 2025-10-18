@@ -63,9 +63,11 @@ class Projekte extends Component {
         <p className="h1">Nutzt: Left Shift, Strg und WASD für Bewegungen</p>
         <p className="h1">2. Project Demo: Python</p>
         <video width={800} height={600} src='./proj.mp4' controls='controls' autoPlay="true"></video>
-        <p><b>Dieses Projekt wurde mit Numpy und Tkinter gemeinsam gemacht.</b></p>
-        <p><b>Zudem wurde die GPU angewandt, zum schnelleren berechnen.</b></p>
-        <a className="linkButton" href='pyDemo.zip'>Wenn du auf diesen Button clickst, dann installierst du das Projekt</a>
+        <p><b>Das erste Projekt habe Ich mit CMake und C++ geschrieben. 
+          Diese dann mit Emscripten in Web Assembly konvertiert.</b></p>
+        <p className="h3">Weitere Projekte habe Ich auf github</p>
+        <p><a href="https://github.com/OssiLeProgrammer/advanced_openGL.git" class="link-underline-warning">Ein Darstellungs Programm für Grafische Modelle und mehr</a></p>
+        <p><a href="https://github.com/OssiLeProgrammer/RaspberryPi-Video-Processing.git" class="link-underline-warning">Ein Programm um Daten (compressed/heisst verkleinert) zu übertragen. Hier mit einem Raspberri Pi Kamera und einem Windows PC.</a></p>
       </div>
     );
   }
