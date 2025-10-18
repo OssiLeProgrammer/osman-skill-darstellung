@@ -19,7 +19,9 @@ Da dieses Projekt mit **React** entwickelt wurde, stellen Sie bitte zunächst si
 Falls alle oben genannten Programme installiert sind, führen Sie bitte folgenden Befehl im Terminal aus:
 
 ```bash
-
+npm install # Damit werden die Notwendigen libraries installiert (z.b. Bootstrap)
+npm run build
+serve -s build
 ```
 
 > Hinweis: Der Terminalpfad muss sich im Verzeichnis des Projekts befinden (z. B. mittels `cd <Projektpfad>`).
